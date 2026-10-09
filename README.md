@@ -9,10 +9,15 @@
 
 # 개발 언어
   - HTML5 / CSS3
-  - Javascript (Jquery)
+  - React 18 (Vite) — 기존 Javascript (Jquery) 버전에서 변환
 
 # 개발 툴
   - Brackets
+
+# 실행 방법
+  - `npm install`
+  - `npm run dev` : 개발 서버 실행
+  - `npm run build` : `dist/` 폴더로 배포용 빌드
 
 # 디자인 툴
   - PhotoShop

@@ -1,4 +1,4 @@
-@media all and (max-width: 499.9px){
+@media all and (max-width: 1399.9px) and (min-width: 1024px){
     .wrap{ width: 100%; }
     header, section, footer{ width: 100%; position: relative; }
 
@@ -6,7 +6,6 @@
     header{
         width: 100%;
         background-color: #fff;
-        box-shadow: 1px 3px 3px #aaa;
 
         position: fixed;
         top: 0;
@@ -14,26 +13,39 @@
         z-index: 8;
     }
 
-    .pc_menu, .pc_hidden_menu{ display: none; }
+    .tab_ham, .tab_menu{ display: none; }
 
     .menu_wrap{ 
         width: 95%;
-        height: 60px;
+        height: 100px;
         margin: 0 auto;
         display: flex;
         align-items: center;
         justify-content: space-between;
         position: relative;
     }
-    .logo_box{width: 70%;}
-    .logo{ height: 20px; margin: 0 auto;}
-    .tab_ham{ width: 30%; }
-    .tab_ham>img.ham{ height: 20px; cursor: pointer; }
-    
-    .lang_box{
-        width: 30%;
+    .logo{ height: 30px; }
+
+    .pc_menu{
+        width: /*1200px*/ 74%;
         height: 100%;
-        font-size: 0.5rem;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        font-size: 1.1rem;
+    }
+
+    .pc_menu_li{ 
+        width: 20%;
+        height: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .lang_box{
+        height: 100%;
+        font-size: 0.8rem;
         display: flex;
         justify-content: space-around;
         align-items: center;
@@ -41,66 +53,40 @@
 
     /* hidden menu */
 
-    .tab_menu{
+    .pc_hidden_menu{
         width: 100%;
-        height: 300px;
-        padding-top: 15px;
-        padding-bottom: 15px;
         border-top: 1px solid #aaa;
+        box-shadow: 1px 4px 3.5px #aaa;
         display: none;
-        position: relative;
     }
-    
-    .tab_menu_box{
-        width: 95%;
+
+    .pc_sub_menu{
         margin: 0 auto;
-    }
-    
-    .tab_main_menu{
-        width: 30%;
-        height: 300px;
-        float: left;
-    }
-    
-    .tab_main_li{
-        width: 100%;
-        height: 14.2857%;
-        font-size: 0.78em;
-    }
-    
-    .tab_sub_menu{
-        width: 70%;
-        height: 300px;
-        float: left;
-    }
-    
-    .tab_sub_li{
-        width: 100%;
-        height: 14.2857%;
-    }
-    
-    .tab_sub_li>p{
-        width: 33.3333%;
-        height: 50%;
-        float: left;
-        font-size: 0.6rem;
-    }
-    
-    .tab_sub_li>p>a{
         display: flex;
-        align-items: baseline;
     }
-    
-    .tab_main_2, .tab_sub_2{ height: 28.5714%; }
-    
+
+    .sub_menu_li{
+        box-sizing: border-box;
+        width: 20%;
+        padding-left: 3%;
+        font-size: 0.9rem;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sub_menu_li a{ margin: 10px 0;}
+    .sub_menu_li a:last-child{ margin-bottom: 20px;}
+    .sub_menu_li a:first-child{ margin-top: 20px;}
+
     /* left_go */
 
     .left_go{
         width: 30px;
-        height: 65vh;
+        height: 90vh;
         position: fixed;
-        top: 15vh;
-        left: 30px;
+        top: 10vh;
+        left: 50px;
         z-index: 5;
         display: flex;
         flex-direction: column;
@@ -109,8 +95,8 @@
 
     .left_go_list{
         width: 100%;
-        height: 90px;
-        font-size: 1.3rem;
+        height: 115px;
+        font-size: 30px;
         color: #aaa;
         position: relative;
         cursor: pointer;
@@ -119,7 +105,7 @@
     .left_go_list::before{
         content: '';
         width: 5px;
-        height: 50px;
+        height: 75px;
         background-color: #aaa;
         position: absolute;
         left: -10px;
@@ -129,10 +115,19 @@
     .left_go_list::after{
         content: '';
         width: 5px;
-        height: 50px;
+        height: 75px;
         position: absolute;
         left: -5px;
         top: 10px;
+    }
+
+    .go_detail{
+        font-size: 0.65rem;
+        line-height: 0.7rem;
+        transform: rotateZ(90deg);
+        position: absolute;
+        top: 55px;
+        left: -12px;
     }
 
     .go_orion{ color: #e3051a; }
@@ -146,29 +141,29 @@
     .go_jeju{ color: #37b3ca; }
     .go_jeju::before{ background-color: #37b3ca; }
 
-    .go_detail{display: none;}
+    .left_go_list:nth-child(2)>.go_detail{ top: 60px; left: -15px; }
+    .left_go_list:nth-child(3)>.go_detail{ top: 60px; left: -16px; white-space: nowrap !important; }
+    .left_go_list:nth-child(5)>.go_detail{ top: 60px; left: -16px; }
 
     /* text_box 공통사항 */
     .text_box{
-        width: 80% !important;
         position: absolute;
         left: 15.8333%;
-        margin-left: 3%;
     }
 
-    .little_title{font-size: 0.75rem; line-height: 0.3rem; }
-    .title{ font-size: 2.0rem; font-weight: 900; }
-    .detail{ font-size: 0.9rem; margin: 10px 0 15px 0; font-weight: 600; }
-    .moreTo{ font-size: 0.75rem; } 
-    
+    .little_title{font-size: 1.0rem; line-height: 0.3rem}
+    .title{ font-size: 3.0rem; font-weight: 900; }
+    .detail{ font-size: 1.5rem; margin: 30px 0 20px 0; font-weight: 500; }
+    .moreTo{ font-size: 1.0rem; }
+
     /* section_1 : Orion */
     .sec_1>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/orionCompany.png);
+        background-image: url(../assets/img/pc/orionCompany.png);
         background-repeat: no-repeat;
-        background-size: 100%;
-        background-position: right bottom;
+        background-size: cover;
+        background-position: bottom;
 
         position: absolute;
         left: 0;
@@ -177,7 +172,7 @@
 
     .t_box_1{
         color: #e3051a;
-        top: 25%;
+        top: 30%;
     }
     .t_box_1 a{ color: #e3051a; }
 
@@ -185,7 +180,7 @@
     .sec_2>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/ChocopieHouse.png);
+        background-image: url(../assets/img/pc/ChocopieHouse.png);
         background-repeat: no-repeat;
         background-size: 100%;
         background-position: left bottom;
@@ -199,8 +194,7 @@
         margin-left: 5%;
         text-align: right;
         color: #8b4222;
-        top: 30%;
-        left: 10%;
+        top: 60%;
     }
     .t_box_2 a{ color: #8b4222; }
 
@@ -208,7 +202,7 @@
     .sec_3>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/MarketO.png);
+        background-image: url(../assets/img/pc/MarketO.png);
         background-repeat: no-repeat;
         background-size: 100%;
         background-position: right bottom;
@@ -220,7 +214,7 @@
 
     .t_box_3{
         color: #639d2f;
-        top: 30%;
+        top: 55%;
     }
     .t_box_3 a{ color: #639d2f; }
 
@@ -228,19 +222,20 @@
     .sec_4>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/Dr.You.png);
+        background-image: url(../assets/img/pc/Dr.You.png);
         background-repeat: no-repeat;
-        background-size: 100%;
-        background-position: right bottom;
+        background-size: cover;
+        background-position: left bottom;
         position: absolute;
         left: 0;
         right: 0;
     }
 
     .t_box_4{
-        text-align: left;
+        margin-left: 5%;
+        text-align: right;
         color: #42080b;
-        top: 30%;
+        top: 60%;
     }
     .t_box_4 a{ color: #42080b; }
 
@@ -248,9 +243,9 @@
     .sec_5>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/JejuYongAmsoo.png);
+        background-image: url(../assets/img/pc/JejuYongAmsoo.png);
         background-repeat: no-repeat;
-        background-size: 100%;
+        background-size: cover;
         background-position: right bottom;
 
         position: absolute;
@@ -260,7 +255,7 @@
 
     .t_box_5{
         color: #37b3ca;
-        top: 30%;
+        top: 25%;
     }
     .t_box_5 a{ color: #37b3ca; }
 
@@ -274,16 +269,15 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        z-index: 9;
     }
 
     .site_map a{ color: #333;}
     .site_map{
         margin-bottom: 10px;
-        font-size: 0.7rem;
+        font-size: 1.1rem;
         font-weight: 800;
     }
 
-    .addr{ width: 262.64px; margin: 0 auto; font-size: 0.3rem; margin-bottom: 10px; }
-    .copy{ font-size: 0.2rem; }
+    .addr{ font-size: 0.9rem; margin-bottom: 10px; }
+    .copy{ font-size: 0.6rem; }
 }

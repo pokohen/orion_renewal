@@ -166,7 +166,7 @@
     .sec_1>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/orionCompany.png);
+        background-image: url(../assets/img/tab/orionCompany.png);
         background-repeat: no-repeat;
         background-size: 80%;
         background-position: right bottom;
@@ -186,7 +186,7 @@
     .sec_2>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/ChocopieHouse.png);
+        background-image: url(../assets/img/tab/ChocopieHouse.png);
         background-repeat: no-repeat;
         background-size: 80%;
         background-position: left bottom;
@@ -208,7 +208,7 @@
     .sec_3>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/MarketO.png);
+        background-image: url(../assets/img/tab/MarketO.png);
         background-repeat: no-repeat;
         background-size: 80%;
         background-position: right bottom;
@@ -228,7 +228,7 @@
     .sec_4>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/Dr.You.png);
+        background-image: url(../assets/img/tab/Dr.You.png);
         background-repeat: no-repeat;
         background-size: 75%;
         background-position: right bottom;
@@ -249,7 +249,7 @@
     .sec_5>div.bg_box{
         width: 100%;
         height: 100%;
-        background-image: url(../img/tab/JejuYongAmsoo.png);
+        background-image: url(../assets/img/tab/JejuYongAmsoo.png);
         background-repeat: no-repeat;
         background-size: 80%;
         background-position: right bottom;
